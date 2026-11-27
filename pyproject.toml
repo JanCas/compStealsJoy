@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compStealsJoy"
+version = "0.1.0"
+description = "Immutable, reusable train/validation/test splits for tabular datasets"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["pandas>=2.2", "numpy>=1.26", "pyarrow>=15"]
+
+[project.urls]
+Repository = "https://github.com/JanCas/compStealsJoy"
+Issues = "https://github.com/JanCas/compStealsJoy/issues"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
